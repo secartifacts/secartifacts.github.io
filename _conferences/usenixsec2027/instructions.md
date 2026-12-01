@@ -12,7 +12,7 @@ For each cycle, a single HotCRP instance will be used to manage the AE for both 
 
 **HotCRP links for artifact submission:**
 
-* Cycle-1: TBA
+* Cycle-1: [https://sec27cycle1ae.usenix.hotcrp.com/](https://sec27cycle1ae.usenix.hotcrp.com/)
 * Cycle-2: TBA
 
 The following describes what the authors are expected to do prior to each deadline.
