@@ -21,9 +21,9 @@ Before submitting your artifact, please check the information and submission gui
 Submission page: [https://ndss27ae-summer.hotcrp.com](https://ndss27ae-summer.hotcrp.com)
 
 ### Fall Cycle
-* Artifact registration deadline (for accepted papers and minor/major revisions): Wed, 9 Dec 2026
-* Artifact submission deadline (for accepted papers and minor/major revisions): Sun, 13 Dec 2026
-* Kick-the-tires stage (preliminary questions for authors): Tue, 15 Dec 2026 to Tue, 22 Dec 2026
+* Artifact registration deadline (for accepted papers and minor/major revisions): ~~Wed, 9 Dec 2026~~ Sun, 13 Dec 2026
+* Artifact submission deadline (for accepted papers and minor/major revisions): ~~Sun, 13 Dec 2026~~ Tue, 15 Dec 2026
+* Kick-the-tires stage (preliminary questions for authors): ~~Tue, 15 Dec 2026~~ Wed, 16 Dec 2026 to Tue, 22 Dec 2026
 * Artifact decisions: Sun, 1 Feb 2027
 * Camera-ready deadline for papers: Sun, 7 Feb 2027
 
